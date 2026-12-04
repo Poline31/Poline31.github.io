@@ -170,7 +170,7 @@ Since only July 2026, numerous hybrid attacks and alarming events had took place
 When considered alongside the cyberattacks targeting Poland, these developments paint a complex picture of the hybrid-threat environment the country is facing. 
 This broader security context is also reflected in Prime Minister Donald Tusk’s warnings about a possible escalation of Russian actions and in the government’s publication of a Safety Handbook, which advises citizens how to prepare for crises such as prolonged power, water or heating outages.
 
-## 10. Conclusion
+## 9. Conclusion
 
 The incidents recorded in the Poline CTI tracker demonstrate the diversity of cyber threats affecting Poland's digital and strategically important environments.
 The incidents involving electricity infrastructure and a CHP plant are particularly relevant to the assessment of risks to critical infrastructure.
